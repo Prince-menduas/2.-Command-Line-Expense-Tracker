@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "date": "2026-06-19",
+        "amount": 15.5,
+        "category": "Food",
+        "description": "Lunch at cafe"
+    },
+    {
+        "id": 2,
+        "date": "2026-06-19",
+        "amount": 45.0,
+        "category": "Transport",
+        "description": "Gas station"
+    }
+]
